@@ -69,7 +69,7 @@ export function Contact() {
 
           <a
             href={`tel:${portfolioData.contact.phone.replace(/\s+/g, "")}`}
-            className="flex items-center gap-3.5 rounded-2xl border border-zinc-200 bg-white p-5 transition-colors hover:border-emerald-500/40 dark:border-white/10 dark:bg-zinc-900/50"
+            className="flex items-center gap-3.5 rounded-2xl border border-zinc-200 bg-white p-5 transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-emerald-500/40 dark:border-white/10 dark:bg-zinc-900/50 dark:hover:border-emerald-500/40"
           >
             <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
               <Phone className="h-5 w-5" />
@@ -88,7 +88,7 @@ export function Contact() {
             href={portfolioData.contact.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-3.5 rounded-2xl border border-zinc-200 bg-white p-5 transition-colors hover:border-emerald-500/40 dark:border-white/10 dark:bg-zinc-900/50"
+            className="flex items-center gap-3.5 rounded-2xl border border-zinc-200 bg-white p-5 transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-emerald-500/40 dark:border-white/10 dark:bg-zinc-900/50 dark:hover:border-emerald-500/40"
           >
             <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
               <LinkedInIcon className="h-5 w-5" />
@@ -107,7 +107,7 @@ export function Contact() {
             href={portfolioData.contact.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-3.5 rounded-2xl border border-zinc-200 bg-white p-5 transition-colors hover:border-emerald-500/40 dark:border-white/10 dark:bg-zinc-900/50"
+            className="flex items-center gap-3.5 rounded-2xl border border-zinc-200 bg-white p-5 transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-emerald-500/40 dark:border-white/10 dark:bg-zinc-900/50 dark:hover:border-emerald-500/40"
           >
             <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
               <GitHubIcon className="h-5 w-5" />

@@ -1,6 +1,7 @@
 import { Briefcase, Calendar, CheckCircle2 } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
 import { SectionHeading } from "./SectionHeading";
+import { TechBadge } from "./TechBadge";
 
 export function Experience() {
   return (
@@ -12,14 +13,14 @@ export function Experience() {
         <SectionHeading
           eyebrow="Experience"
           title="Professional Journey"
-          subtitle="2 years of building production React, Next.js, and TypeScript applications with a focus on scalable UI architecture and API reliability."
+          subtitle="2.5+ years of building production React, Next.js, and TypeScript applications with a focus on scalable UI architecture and API reliability."
         />
 
         <div className="space-y-6">
           {portfolioData.experience.map((exp) => (
             <article
               key={`${exp.company}-${exp.period}`}
-              className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-xs sm:p-8 dark:border-white/10 dark:bg-zinc-900/50"
+              className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-xs transition-all duration-300 ease-out hover:border-emerald-500/30 sm:p-8 dark:border-white/10 dark:bg-zinc-900/50 dark:hover:border-emerald-500/30"
             >
               <div className="flex flex-col justify-between gap-3 border-b border-zinc-200/80 pb-5 sm:flex-row sm:items-center dark:border-white/10">
                 <div>
@@ -54,12 +55,7 @@ export function Experience() {
 
               <div className="mt-6 flex flex-wrap gap-2 border-t border-zinc-200/80 pt-5 dark:border-white/10">
                 {exp.stack.map((tech) => (
-                  <span
-                    key={tech}
-                    className="rounded-md bg-zinc-100 px-2.5 py-1 font-mono text-xs font-medium text-zinc-700 dark:bg-white/5 dark:text-zinc-300"
-                  >
-                    {tech}
-                  </span>
+                  <TechBadge key={tech} name={tech} />
                 ))}
               </div>
             </article>

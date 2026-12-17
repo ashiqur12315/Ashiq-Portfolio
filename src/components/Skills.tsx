@@ -1,6 +1,7 @@
 import { Code2, Cpu, Database, Wrench } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
 import { SectionHeading } from "./SectionHeading";
+import { TechBadge } from "./TechBadge";
 
 const categoryIcons: Record<string, typeof Code2> = {
   "Front-End": Code2,
@@ -28,7 +29,7 @@ export function Skills() {
             return (
               <div
                 key={group.category}
-                className="rounded-2xl border border-zinc-200 bg-white p-6 dark:border-white/10 dark:bg-zinc-900/50"
+                className="rounded-2xl border border-zinc-200 bg-white p-6 transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-emerald-500/40 dark:border-white/10 dark:bg-zinc-900/50 dark:hover:border-emerald-500/40"
               >
                 <div className="flex items-center gap-3">
                   <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
@@ -44,14 +45,9 @@ export function Skills() {
                   </div>
                 </div>
 
-                <div className="mt-5 flex flex-wrap gap-2">
+                <div className="mt-5 flex flex-wrap gap-2.5">
                   {group.items.map((skill) => (
-                    <span
-                      key={skill}
-                      className="rounded-lg border border-zinc-200 bg-zinc-50 px-3 py-1.5 font-mono text-xs font-medium text-zinc-800 transition-colors hover:border-emerald-500/40 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200"
-                    >
-                      {skill}
-                    </span>
+                    <TechBadge key={skill} name={skill} className="px-3.5 py-2 text-sm" />
                   ))}
                 </div>
               </div>

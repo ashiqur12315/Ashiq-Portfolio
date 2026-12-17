@@ -18,7 +18,7 @@ export function Education() {
 
         <div className="grid gap-6 lg:grid-cols-5">
           {/* Degree card */}
-          <div className="rounded-2xl border border-zinc-200 bg-white p-6 lg:col-span-2 dark:border-white/10 dark:bg-zinc-900/50">
+          <div className="rounded-2xl border border-zinc-200 bg-white p-6 transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-emerald-500/40 lg:col-span-2 dark:border-white/10 dark:bg-zinc-900/50 dark:hover:border-emerald-500/40">
             <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
               <GraduationCap className="h-5 w-5" />
             </div>
@@ -49,7 +49,7 @@ export function Education() {
             {courses.map((course) => (
               <div
                 key={course.title}
-                className="flex flex-col justify-between gap-4 rounded-2xl border border-zinc-200 bg-white p-6 sm:flex-row sm:items-center dark:border-white/10 dark:bg-zinc-900/50"
+                className="flex flex-col justify-between gap-4 rounded-2xl border border-zinc-200 bg-white p-6 transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-emerald-500/40 sm:flex-row sm:items-center dark:border-white/10 dark:bg-zinc-900/50 dark:hover:border-emerald-500/40"
               >
                 <div className="flex items-start gap-3.5">
                   <span className="mt-0.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">

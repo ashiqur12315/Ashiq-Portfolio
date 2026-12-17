@@ -1,6 +1,7 @@
 import { ArrowUpRight, Layers } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
 import { SectionHeading } from "./SectionHeading";
+import { TechBadge } from "./TechBadge";
 
 export function FeaturedWork() {
   return (
@@ -12,14 +13,14 @@ export function FeaturedWork() {
         <SectionHeading
           eyebrow="Production Domains"
           title="What I Build"
-          subtitle="Core enterprise software domains and engineering capabilities from my production work. Add live demos or GitHub repositories anytime in src/data/portfolio.ts."
+          subtitle="Core enterprise software domains and engineering capabilities from my production work."
         />
 
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {portfolioData.workHighlights.map((project) => (
             <article
               key={project.title}
-              className="group flex flex-col justify-between rounded-2xl border border-zinc-200 bg-white p-6 transition-all hover:border-emerald-500/40 hover:shadow-md dark:border-white/10 dark:bg-zinc-900/50 dark:hover:border-emerald-500/40"
+              className="group flex flex-col justify-between rounded-2xl border border-zinc-200 bg-white p-6 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-emerald-500/40 hover:shadow-md dark:border-white/10 dark:bg-zinc-900/50 dark:hover:border-emerald-500/40"
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
@@ -62,14 +63,9 @@ export function FeaturedWork() {
                 </ul>
               </div>
 
-              <div className="mt-5 flex flex-wrap gap-1.5 pt-2">
+              <div className="mt-5 flex flex-wrap gap-2 pt-2">
                 {project.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="rounded bg-zinc-100 px-2 py-0.5 font-mono text-[11px] text-zinc-700 dark:bg-white/5 dark:text-zinc-300"
-                  >
-                    {tag}
-                  </span>
+                  <TechBadge key={tag} name={tag} className="px-2.5 py-1 text-xs" />
                 ))}
               </div>
             </article>

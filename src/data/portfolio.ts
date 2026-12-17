@@ -34,10 +34,11 @@ export interface ProjectHighlight {
 export const portfolioData = {
   name: "Md. Ashiqur Rahman",
   shortName: "Ashiqur Rahman",
-  role: "Software Engineer (Frontend)",
-  headline: "Building scalable, type-safe web applications with React, Next.js & TypeScript.",
+  role: "Software Engineer",
+  headline:
+    "Building scalable, type-safe full-stack web applications with React, Next.js, TypeScript, Node.js, Golang & MongoDB.",
   summary:
-    "Software Engineer with 2 years of experience building production web applications using React, TypeScript, and modern frontend technologies. Experienced in designing scalable UI architectures, integrating REST APIs, and collaborating within Agile teams. Strong believer in learning technologies based on project requirements and leveraging AI-assisted development responsibly by validating generated solutions through debugging, documentation, and code reviews.",
+    "Software Engineer with 2.5+ years of experience building production web applications using React, Next.js, TypeScript, and modern frontend technologies, alongside backend development with Node.js, Express.js, Golang, PostgreSQL, MongoDB, SQL, and JWT authentication. Experienced in designing scalable UI architectures, integrating REST APIs and payment gateways (Stripe, SSLCommerz), and collaborating within Agile teams. Strong believer in learning technologies based on project requirements and leveraging AI-assisted development responsibly through debugging, documentation, and code reviews.",
   contact: {
     email: "ashiqur12315@gmail.com",
     phone: "+880 1837289986",
@@ -47,7 +48,7 @@ export const portfolioData = {
   },
   experience: [
     {
-      role: "Software Engineer (Frontend)",
+      role: "Software Engineer",
       company: "Hubar Tech Ltd.",
       period: "July 2024 – Present",
       highlights: [
@@ -106,13 +107,23 @@ export const portfolioData = {
       title: "Full-Stack & Payment Integrations",
       domain: "Core Engineering Capabilities",
       summary:
-        "End-to-end familiarity with Node.js, Express.js, JWT authentication, MongoDB, and payment gateways including Stripe and SSLCommerz.",
+        "End-to-end familiarity with Node.js, Express.js, Golang, JWT authentication, PostgreSQL, MongoDB, SQL, and payment gateways including Stripe and SSLCommerz.",
       highlights: [
         "JWT-based authentication & RESTful backend integration",
         "Payment gateway experience with Stripe and SSLCommerz",
         "Cross-platform foundation with React Native",
       ],
-      tags: ["Node.js", "Express.js", "MongoDB", "JWT", "Stripe", "SSLCommerz"],
+      tags: [
+        "Node.js",
+        "Express.js",
+        "Golang",
+        "PostgreSQL",
+        "MongoDB",
+        "SQL",
+        "JWT",
+        "Stripe",
+        "SSLCommerz",
+      ],
     },
   ] as ProjectHighlight[],
   skills: [
@@ -134,7 +145,7 @@ export const portfolioData = {
     {
       category: "Languages",
       description: "Strongly typed frontend & versatile general-purpose languages",
-      items: ["TypeScript", "JavaScript (ES6+)", "Go", "Python"],
+      items: ["TypeScript", "JavaScript (ES6+)", "Golang", "Python"],
     },
     {
       category: "Back-End & Payments",
@@ -142,8 +153,11 @@ export const portfolioData = {
       items: [
         "Node.js",
         "Express.js",
-        "JSON Web Token",
+        "Golang",
+        "PostgreSQL",
         "MongoDB",
+        "SQL",
+        "JSON Web Token",
         "SSLCommerz",
         "Stripe",
       ],
@@ -155,6 +169,7 @@ export const portfolioData = {
         "Git",
         "GitHub",
         "Postman",
+        "Antigravity",
         "Cursor",
         "GitHub Copilot",
         "ChatGPT",
