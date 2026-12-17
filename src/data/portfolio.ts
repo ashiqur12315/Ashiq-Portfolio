@@ -174,15 +174,15 @@ export const portfolioData = {
       issuer: "Indian Institute of Technology (IIT), Chennai, India",
       period: "Jan 2023 – Apr 2023",
       score: "79%",
-      // TODO: Add your E-certificate URL
-      certificateUrl: "",
+      certificateUrl:
+        "https://archive.nptel.ac.in/noc/Ecertificate/?q=NPTEL23CS20S7334176204327171",
     },
     {
       title: "Complete Web Development with Jhankar Mahbub",
       issuer: "Programming Hero",
       period: "Jan 2024 – Jun 2024",
-      // TODO: Add your E-certificate URL
-      certificateUrl: "",
+      certificateUrl:
+        "https://drive.google.com/file/d/1vx4kSAD6bkHyn6YsQ_JJbgQcbPxfovw5/view",
     },
   ] satisfies CourseItem[],
 };
